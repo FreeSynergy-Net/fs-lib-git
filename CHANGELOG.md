@@ -1,5 +1,7 @@
 # Changelog
 
+Retired: moved to `fs-module-git` (a pure move of this tree at 85c4658, the crate renamed). No release is made from this repo.
+
 Baseline: new library, no lockstep history (it was first written as `fs-kernel-git` in the interfaces repo, never released or tagged there; the Supervisor placed it outside the kernel, named `fs-lib-git`); its own version and this file are the whole record.
 
 ## 0.1.0
